@@ -1,5 +1,6 @@
-Welcome to the eYSIP-2016-Web-Monitoring-For-Greenhouse wiki!
 ![e-Yantra Summer Internship](http://www.e-yantra.org/img/EyantraLogoLarge.png)
+
+**Welcome to the eYSIP-2016-Web-Monitoring-For-Greenhouse wiki**!
 ***
 Through this project we will design a web portal which will be used for control/monitor the various aspects of the greenhouse mainly scheduling/manual switching of irrigation valves, visualization of the data collected from the sensors nodes, managing the devices and displaying their status.
 
