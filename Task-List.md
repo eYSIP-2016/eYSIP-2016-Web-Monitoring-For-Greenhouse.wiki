@@ -5,7 +5,7 @@
 - [x] Understanding the current back-end system of the Greenhouse and use of Git/Github for committing changes.
 - [x] Study Bower, AngularJS, Websocket, Node.Js and Bootstrap and installing LAMP/Nodejs on the System
 - [x] Designing a small web page using Bootstrap, add some angularJS features in it.
-- [ ] Demo code for setting a websocket server using Node.Js and test it using AngularJS based web page
+- [x] Demo code for setting a websocket server using Node.Js and test it using AngularJS based web page
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 2 (Access Restricted)**
 
