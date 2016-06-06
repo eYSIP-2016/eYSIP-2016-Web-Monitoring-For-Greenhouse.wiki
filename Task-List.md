@@ -10,7 +10,7 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 2 (Access Restricted)**
 
 
-- [ ] Create a Login Page, add features for registering new Users.
+- [x] Create a Login Page, add features for registering new Users.
 - [ ] Create a Admin Page for managing users
 - [ ] Creating demo pages and restricting their access
 - [ ] Creating Device Management page
