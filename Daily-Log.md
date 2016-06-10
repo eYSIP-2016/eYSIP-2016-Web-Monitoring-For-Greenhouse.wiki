@@ -15,3 +15,14 @@ Studied and implemented web socket concept.
 
 ###Day 6
 Started designing and developing Signup and Login pages.
+
+###Day 7
+Developed Signup and Login pages.
+###Day 8
+Started forgotpassword and manageusers page
+###Day 9
+Developing forgotpassword and manageusers page
+###Day 10
+Developing forgotpassword and manageusers page
+###Day 11
+Developed forgotpassword and manageusers page
