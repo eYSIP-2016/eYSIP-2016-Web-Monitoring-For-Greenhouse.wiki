@@ -11,7 +11,7 @@
 
 
 - [x] Create a Login Page, add features for registering new Users.
-- [ ] Create a Admin Page for managing users
+- [x] Create a Admin Page for managing users
 - [ ] Creating demo pages and restricting their access
 - [ ] Creating Device Management page
 
