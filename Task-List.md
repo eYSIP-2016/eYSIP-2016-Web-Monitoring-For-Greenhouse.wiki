@@ -13,7 +13,7 @@
 - [x] Create a Login Page, add features for registering new Users.
 - [x] Create a Admin Page for managing users
 - [ ] Creating demo pages and restricting their access
-- [ ] Creating Device Management page
+- [x] Creating Device Management page
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 3 (Playing with WebSocket)**
 
