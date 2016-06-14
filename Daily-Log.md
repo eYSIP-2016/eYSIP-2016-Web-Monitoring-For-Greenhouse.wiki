@@ -26,3 +26,10 @@ Developing forgotpassword and manageusers page
 Developing forgotpassword and manageusers page
 ###Day 11
 Developed forgotpassword and manageusers page
+###Day 12
+Developing devicemanagement page
+###Day 13
+Developing devicemanagement and valve control page
+###Day 14
+Developed devicemanagement page
+
