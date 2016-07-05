@@ -64,5 +64,6 @@ Developed Device Status page.
 ###Day 22
 Developing Valve Control page.
 
-###Day 19
-Developing Valve Control and Device Status pages.
+###Day 23
+Developing Valve Control page.
+
