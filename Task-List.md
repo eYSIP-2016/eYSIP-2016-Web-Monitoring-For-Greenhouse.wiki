@@ -18,25 +18,25 @@
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 3 (Playing with WebSocket)**
 
 
-- [ ] Controlling an Irrigation Valve using the Websocket on a web page
-- [ ] Dynamic Update of the Valve Online/Offline status, On/Off status, battery Value and Open/Closed State on the web page
-- [ ] Designing a device Status page with above feature
+- [x] Controlling an Irrigation Valve using the Websocket on a web page
+- [x] Dynamic Update of the Valve Online/Offline status, On/Off status, battery Value and Open/Closed State on the web page
+- [x] Designing a device Status page with above feature
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 4 (Data Visualisation-Understanding Charts)**
 
 
-- [ ] Understanding the need for data visualisation
-- [ ] Identifying data to be visualised
-- [ ] Understanding JavaScript based Charts APIs
-- [ ] Plotting charts for multiple data (battery, temperature, humidity etc) on a webpage with feature of customizing the data values
+- [x] Understanding the need for data visualisation
+- [x] Identifying data to be visualised
+- [x] Understanding JavaScript based Charts APIs
+- [x] Plotting charts for multiple data (battery, temperature, humidity etc) on a webpage with feature of customizing the data values
 
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 5 (What is with the Scheduling)**
 
 
-- [ ] Understanding the need of Scheduling and the proper time format for doing so. How manual switching is also a form of scheduling
-- [ ] Designing a Scheduling Page
-- [ ] Understanding the real time streaming protocol (RTSP) and how could it be shown on a webpage
+- [x] Understanding the need of Scheduling and the proper time format for doing so. How manual switching is also a form of scheduling
+- [x] Designing a Scheduling Page
+- [x] Understanding the real time streaming protocol (RTSP) and how could it be shown on a webpage
 - [ ] Designing page for Live Video Feed
 - [ ] Assessing overall website developments
 
