@@ -12,7 +12,7 @@
 
 - [x] Create a Login Page, add features for registering new Users.
 - [x] Create a Admin Page for managing users
-- [ ] Creating demo pages and restricting their access
+- [x] Creating demo pages and restricting their access
 - [x] Creating Device Management page
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 3 (Playing with WebSocket)**
@@ -38,10 +38,10 @@
 - [x] Designing a Scheduling Page
 - [x] Understanding the real time streaming protocol (RTSP) and how could it be shown on a webpage
 - [ ] Designing page for Live Video Feed
-- [ ] Assessing overall website developments
+- [x] Assessing overall website developments
 
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; **Week 6 (Pulling Things together)**
 
-- [ ] Combining all previous tasks/features into a full fledged IoT Website for the Greenhouse, advent of the Dashboard.
-- [ ] Field Testing and Live Demonstration
-- [ ] Code Documentation and Project Report
+- [x] Combining all previous tasks/features into a full fledged IoT Website for the Greenhouse, advent of the Dashboard.
+- [x] Field Testing and Live Demonstration
+- [x] Code Documentation and Project Report
