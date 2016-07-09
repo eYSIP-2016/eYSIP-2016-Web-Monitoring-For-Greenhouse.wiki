@@ -1,11 +1,14 @@
 ###Day 1
-Learning Angular and installing softwares required for project.
+Learning AngularJS
+Installing softwares required for project.
 
 ###Day 2
-Learning Angular and installing softwares required for project.
+Learning AngularJS 
+Installing softwares required for project.
 
 ###Day 3
-Learning Angular and installing softwares required for project.
+Learning AngularJS
+Installing softwares required for project.
 
 ###Day 4
 Designed a small webpage containing Bootstrap and Angular JS features.
@@ -66,4 +69,22 @@ Developing Valve Control page.
 
 ###Day 23
 Developing Valve Control page.
+
+###Day 24
+Developing Valve Control and started developing data visualisation page.
+
+###Day 25
+Developing Valve Control and developing data visualisation page.
+
+###Day 26
+Started developing Scheduling page and developing data visualisation page.
+
+###Day 27
+Developing Scheduling page and developing data visualisation page.
+
+###Day 28
+Developed Scheduling page and developing data visualisation page.
+
+###Day 29
+Started developing dashboard,live video feed page.
 
